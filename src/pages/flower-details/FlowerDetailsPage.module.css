@@ -1,0 +1,108 @@
+.page {
+  display: grid;
+  grid-template-columns: minmax(280px, 420px) 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.image {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid #dfebe3;
+  object-fit: cover;
+}
+
+.content {
+  background: #fff;
+  border: 1px solid #dfebe3;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.title {
+  margin: 0;
+  font-size: 30px;
+  color: #174a31;
+}
+
+.description {
+  color: #395b4b;
+  line-height: 1.5;
+}
+
+.meta {
+  margin: 8px 0;
+}
+
+.inStock {
+  color: #1f7a44;
+  font-weight: 700;
+}
+
+.outOfStock {
+  color: #ac2c2c;
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.primaryButton,
+.secondaryButton {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.primaryButton {
+  background: #1f6d47;
+  color: #fff;
+}
+
+.primaryButton:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+.secondaryButton {
+  background: #e9f3ee;
+  color: #163f2b;
+}
+
+.notFoundWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.notFoundTitle {
+  margin: 0;
+}
+
+.backLink {
+  display: inline-block;
+  border-radius: 10px;
+  background: #1f6d47;
+  color: #fff;
+  padding: 9px 14px;
+  text-decoration: none;
+}
+
+.feedback {
+  margin: 12px 0 0;
+  color: #1e5539;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+}

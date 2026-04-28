@@ -1,0 +1,101 @@
+.card {
+  background: #fff;
+  border: 1px solid #e3ece6;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 440px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(31, 44, 36, 0.12);
+}
+
+.imageLink {
+  display: block;
+}
+
+.image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.content {
+  padding: 14px;
+  flex-grow: 1;
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.titleLink {
+  text-decoration: none;
+  color: inherit;
+}
+
+.titleLink:hover {
+  color: #1f6d47;
+}
+
+.meta,
+.rating,
+.price {
+  margin: 6px 0;
+}
+
+.price {
+  font-weight: 700;
+}
+
+.inStock {
+  color: #1f7a44;
+  font-weight: 600;
+}
+
+.outOfStock {
+  color: #ac2c2c;
+  font-weight: 600;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 0 14px 14px;
+}
+
+.detailsButton,
+.buyButton {
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.detailsButton {
+  background: #1f6d47;
+  color: #fff;
+  text-decoration: none;
+}
+
+.detailsButton:hover {
+  background: #1b5e3d;
+}
+
+.buyButton {
+  border: 1px solid #1f6d47;
+  background: #fff;
+  color: #1f6d47;
+  cursor: pointer;
+}
+
+.buyButton:disabled {
+  opacity: 0.65;
+  cursor: default;
+}

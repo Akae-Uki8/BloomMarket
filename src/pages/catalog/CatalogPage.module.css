@@ -1,0 +1,36 @@
+.page {
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  margin-bottom: 4px;
+}
+
+.title {
+  margin: 0;
+  font-size: 32px;
+  color: #174a31;
+}
+
+.description {
+  margin: 10px 0 0;
+  max-width: 860px;
+  color: #385b4a;
+  line-height: 1.5;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.empty {
+  margin: 10px 0;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px dashed #b7ccbf;
+  background: #f8fcfa;
+  font-weight: 600;
+}
