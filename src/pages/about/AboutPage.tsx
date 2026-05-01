@@ -32,7 +32,7 @@ export default function AboutPage() {
 
       <article className={styles.developer}>
         <h3 className={styles.cardTitle}>Розробник</h3>
-        <p className={styles.text}>Студент групи 1КІ-25м Вареник Анна</p>
+        <p className={styles.text}>Студентка групи 1КІ-25м Вареник Анна</p>
       </article>
     </section>
   );
